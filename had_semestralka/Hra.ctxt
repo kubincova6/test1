@@ -1,0 +1,13 @@
+#BlueJ class context
+#Tue Dec 15 20:36:26 CET 2026
+comment0.target=Hra
+comment1.target=Hra()
+comment2.target=void posunHore()
+comment3.target=void posunDole()
+comment4.target=void posunVlavo()
+comment5.target=void posunVpravo()
+comment6.target=void tik()
+comment7.params=smer
+comment7.target=Poloha getNovaPoloha(Smer)
+comment8.target=void premiestniJedlo()
+numComments=9
