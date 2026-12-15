@@ -1,0 +1,17 @@
+#BlueJ class context
+#Tue Dec 15 20:34:23 CET 2026
+comment0.target=HadSegment
+comment1.params=poloha
+comment1.target=HadSegment(Poloha)
+comment2.target=Poloha getPoloha()
+comment3.params=poloha
+comment3.target=void setPoloha(Poloha)
+comment4.params=novaPoloha
+comment4.target=void pohniNaNovuPoziciu(Poloha)
+comment5.params=novySegment
+comment5.target=void pridajSegment(HadSegment)
+comment6.target=Poloha getPoslednaPoloha()
+comment7.params=p
+comment7.target=boolean obsahujePolohu(Poloha)
+comment8.target=boolean narazilDoSeba()
+numComments=9

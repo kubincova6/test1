@@ -1,0 +1,10 @@
+#BlueJ class context
+#Tue Dec 15 20:34:23 CET 2026
+comment0.target=Poloha
+comment1.params=x y
+comment1.target=Poloha(int, int)
+comment2.target=int getX()
+comment3.target=int getY()
+comment4.params=smer krok
+comment4.target=Poloha getNext(Smer, int)
+numComments=5

@@ -1,0 +1,9 @@
+#BlueJ class context
+#Tue Dec 15 20:35:56 CET 2026
+comment0.target=Jedlo
+comment1.params=poloha
+comment1.target=Jedlo(Poloha)
+comment2.target=Poloha getPoloha()
+comment3.params=poloha
+comment3.target=void setPoloha(Poloha)
+numComments=4
